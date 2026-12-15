@@ -1,7 +1,7 @@
 type ProjectCardProps = {
   title: string;
   description: string;
-  imgSrc: string;
+  imgSrc?: string;
   link: string;
 };
 
@@ -22,7 +22,7 @@ export function ProjectCard({
   card.innerHTML = `
                 <div>
                 <h1 class="text-2xl">${title}</h1>
-                <img src=${imgSrc} alt="" />
+                ${imgSrc ? `<img src="${imgSrc}" alt="" />` : ""}
                 <p>
                   ${description}
                 </p>

@@ -120,6 +120,18 @@ avatarController.init();
 
 container?.append(
   ProjectCard({
+    title: "Bank Assist Agent",
+    description:
+      "A security-first banking assistant that answers Turkish and English account and transaction questions. Built with a LangGraph workflow and MCP tools: the model never supplies the customer id, SQL is read-only and layered, and a pure-Python guardrail masks PII (TCKN, IBAN, cards) and blocks other customers' data. Includes JSONL audit logging, a browser chat UI and 39 automated tests. Works with Gemini or a local Llama 3.2 model.",
+    link: "https://github.com/elifaslnn/bank-assist-agent",
+  }),
+  ProjectCard({
+    title: "RAG Project Idea Generator",
+    description:
+      "TÜBİTAK 2209-A supported graduation project. Recent arXiv abstracts are embedded with SPECTER, searched with FAISS and re-ranked by a SciBERT cross-encoder before a self-hosted Llama 3.2 model generates original project ideas. Raising the candidate count from 5 to 10 improved human-rated relevance by 20%. FastAPI backend, MongoDB history and a React interface.",
+    link: "https://github.com/elifaslnn",
+  }),
+  ProjectCard({
     title: "To Do List",
     description:
       "A to-do list being written in html, css and JavaScript. You can planning your day, taking noteslist the duty you will do for easily. Categorize your lists",
